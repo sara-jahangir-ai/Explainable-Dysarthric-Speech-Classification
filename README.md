@@ -1,371 +1,313 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,35:7C3AED,70:DB2777,100:06B6D4&height=230&section=header&text=Speech%20AI%20Lab&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,40:7C3AED,75:DB2777,100:06B6D4&height=210&section=header&text=Speech%20AI%20Lab&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=DB2777&center=true&vCenter=true&width=650&lines=Listening+to+Speech+with+AI+%F0%9F%8E%A7;Learning+with+Audio+Transformers+%F0%9F%A7%A0;Explaining+Predictions+with+XAI+%E2%9C%A8" alt="Animated project tagline"/>
-</a>
+<img src="assets/anime-intro.gif" width="85%" alt="Anime character introducing the speech AI project" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/AST-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Explainable_AI-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Research-06B6D4?style=for-the-badge"/>
-
-<br/><br/>
-
-### 🌷 Understanding Speech Through Transformers & Explainable AI
-
-*An experimental deep learning project for dysarthric speech classification using spectrograms.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+AI+Project!;Listening+to+Speech+with+Transformers;Understanding+Predictions+with+Explainable+AI" alt="Animated typing introduction" />
 
 <br/>
 
-**🎧 Audio Intelligence · 🧠 Transformers · 🔍 Explainable AI**
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Explainable_AI-9B59B6?style=for-the-badge" />
+
+### 🌸 Explainable Transformer-Based Dysarthric Speech Classification
+
+*From human speech to intelligent predictions — with explanations.*
+
+🎧 Audio Intelligence · 🧠 Transformers · 🔍 Explainable AI · 🌐 Web Application
 
 </div>
 
 ---
 
-# 🌸 01. Welcome to the Project
+# 🌷 01. Welcome to the Project
 
-Imagine teaching a computer to recognize patterns in human speech — and then asking it to explain which parts of the audio influenced its decision.
+Imagine a computer that can analyze speech patterns, classify audio recordings, and show which parts of the input influenced its prediction.
 
-That's the idea behind this project!
+That's what this project explores!
 
-**Explainable Transformer-Based Dysarthric Speech Classification** explores how deep learning can distinguish between dysarthric and typical speech recordings using the TORGO Speech Database.
+**Explainable Transformer-Based Dysarthric Speech Classification** is an academic deep learning project that investigates the classification of dysarthric and typical speech using the **TORGO Speech Database**.
 
-The system combines:
+The project combines audio processing, Log-Mel spectrograms, an Audio Spectrogram Transformer (AST), and Explainable AI.
 
-- 🎧 Audio signal processing
-- 🌈 Log-Mel spectrograms
-- 🧠 Audio Spectrogram Transformer (AST)
-- 🎯 Binary classification
-- 🔍 Integrated Gradients for Explainable AI
+It also includes an HTML-based web interface for interacting with the application.
 
-Our goal is to investigate not only what the model predicts, but also which input regions influence its predictions.
+# 🎯 02. Project Objectives
 
-# 🎯 02. Project Goals
-
-| ✨ Goal | 🔬 Description |
+| Objective | Description |
 |---|---|
-| 🎧 Audio Processing | Prepare speech recordings for model input |
-| 🌈 Spectrograms | Represent audio in the time-frequency domain |
-| 🧠 Transformer Learning | Apply a pretrained AST architecture |
-| 🎯 Classification | Distinguish dysarthric and typical speech |
-| 🔍 Explainability | Investigate predictions using Integrated Gradients |
-| 📊 Evaluation | Measure performance using classification metrics |
+| 🎧 Audio Processing | Prepare speech recordings for analysis |
+| 🌈 Spectrogram Generation | Convert audio into Log-Mel representations |
+| 🧠 Transformer Learning | Apply an Audio Spectrogram Transformer |
+| 🎯 Speech Classification | Classify dysarthric and typical speech |
+| 🔍 Explainable AI | Investigate predictions using Integrated Gradients |
+| 🌐 Web Interface | Provide an HTML-based user interface |
 
-# 🗺️ 03. The AI Journey
+# 🗺️ 03. The AI Pipeline
 
 <div align="center">
 
-### From Audio Waves to Explainable Predictions
+### How the system works
 
 </div>
 
 ```mermaid
 flowchart TD
-    A(["🎧 TORGO Audio Dataset"]):::pink
-    B["🎵 Audio Preprocessing"]:::purple
-    C["🌈 Log-Mel Spectrogram"]:::cyan
-    D["🧩 2D Patch Creation"]:::lavender
-    E["🔢 Patch Embeddings"]:::blue
-    F["🧠 AST Transformer"]:::purple
-    G["✨ Self-Attention"]:::pink
-    H{"🎯 Binary Classification"}:::cyan
-    I(["🩷 Dysarthric Speech"]):::pink
-    J(["💙 Typical Speech"]):::blue
-    K["🔍 Integrated Gradients"]:::purple
-    L(["🌟 XAI Attribution Heatmap"]):::cyan
-
-    A --> B --> C --> D --> E --> F --> G --> H
-    H --> I
-    H --> J
-    I --> K
+    A(["🎧 TORGO Audio Dataset"]) --> B["🎵 Audio Preprocessing"]
+    B --> C["🌈 Log-Mel Spectrogram"]
+    C --> D["🧩 2D Patch Creation"]
+    D --> E["🔢 Patch Embeddings"]
+    E --> F["🧠 AST Transformer"]
+    F --> G["✨ Self-Attention"]
+    G --> H{"🎯 Binary Classification"}
+    H --> I(["🩷 Dysarthric Speech"])
+    H --> J(["💙 Typical Speech"])
+    I --> K["🔍 Integrated Gradients"]
     J --> K
-    K --> L
+    K --> L(["🌟 Attribution Heatmap"])
 
-    classDef pink fill:#FCE7F3,stroke:#DB2777,color:#831843,stroke-width:2px
-    classDef purple fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:2px
-    classDef cyan fill:#CFFAFE,stroke:#0891B2,color:#164E63,stroke-width:2px
-    classDef lavender fill:#F3E8FF,stroke:#A855F7,color:#581C87,stroke-width:2px
-    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
+    classDef pink fill:#FCE7F3,stroke:#DB2777,color:#831843
+    classDef purple fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    classDef cyan fill:#CFFAFE,stroke:#0891B2,color:#164E63
+    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+
+    class A,I pink
+    class B,F,G,K purple
+    class C,L cyan
+    class D,E,J,H blue
 ```
 
-# 🎧 04. Meet the Audio Representation
+# 🎧 04. Audio Processing
 
-A computer does not understand an audio recording in the same way a human listener does. We first convert the signal into a numerical representation.
+Before a Transformer can analyze speech, the raw audio must be converted into a suitable numerical representation.
 
 ### 🌈 Log-Mel Spectrogram
 
-A spectrogram displays how frequency-related energy changes over time.
+A Log-Mel spectrogram represents how the energy of different frequency bands changes over time.
 
-- Horizontal axis → Time
-- Vertical axis → Frequency
-- Color intensity → Signal energy
+- **X-axis:** Time
+- **Y-axis:** Mel frequency
+- **Color intensity:** Log-scaled energy
 
-The Mel scale provides a perceptually motivated frequency representation, while logarithmic compression helps represent a wide range of energy values.
+This representation allows the model to process audio as a two-dimensional input.
 
-<div align="center">
+# 🧠 05. Audio Spectrogram Transformer (AST)
 
-**🎨 From sound to a visual representation**
+The Audio Spectrogram Transformer applies Transformer-based learning to audio spectrograms.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Linear_and_logarithmic_spectrogram.png/800px-Linear_and_logarithmic_spectrogram.png" width="85%" alt="Example spectrogram"/>
+Its main processing stages are:
 
-<sub>Illustrative spectrogram reference; not a result from the TORGO experiment.</sub>
-
-</div>
-
-# 🧠 05. Inside the Transformer
-
-### Audio Spectrogram Transformer (AST)
-
-AST applies a Transformer architecture to spectrogram patches for audio classification.
-
-Its processing stages include:
-
-1. Divide the spectrogram into two-dimensional patches.
-2. Convert patches into numerical embeddings.
+1. Convert the spectrogram into two-dimensional patches.
+2. Transform patches into embeddings.
 3. Add positional information.
 4. Process embeddings through Transformer encoder layers.
-5. Use contextual information for classification.
+5. Use learned representations for classification.
 
-### ✨ Why Self-Attention?
+### ✨ Self-Attention
 
-Self-attention allows different patches to exchange information.
-
-A patch can receive information from other positions, helping the model learn relationships across the spectrogram.
+Self-attention helps the model learn relationships between different spectrogram patches.
 
 ```mermaid
 flowchart LR
-    A["🧩 Patch Input"]:::pink
-    B["🔎 Query"]:::cyan
-    C["🔑 Key"]:::purple
-    D["💎 Value"]:::blue
-    E["✨ Attention Weights"]:::pink
-    F["🧠 Contextual Output"]:::lavender
-
-    A --> B
-    A --> C
-    A --> D
-    B --> E
+    A["🧩 Input Patches"] --> B["🔎 Query"]
+    A --> C["🔑 Key"]
+    A --> D["💎 Value"]
+    B --> E["✨ Attention Scores"]
     C --> E
-    E --> F
+    E --> F["🧠 Weighted Information"]
     D --> F
+    F --> G["🌟 Contextual Representation"]
 
-    classDef pink fill:#FCE7F3,stroke:#DB2777,color:#831843
-    classDef cyan fill:#CFFAFE,stroke:#0891B2,color:#164E63
-    classDef purple fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
-    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    classDef lavender fill:#F3E8FF,stroke:#A855F7,color:#581C87
+    style A fill:#FCE7F3,stroke:#DB2777,color:#831843
+    style E fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    style G fill:#CFFAFE,stroke:#0891B2,color:#164E63
 ```
 
-# 🎯 06. Speech Classification
+# 🎯 06. Binary Speech Classification
 
-The project investigates a binary classification task.
+The project investigates two speech categories:
 
-<div align="center">
-
-| 🩷 Dysarthric Speech | 💙 Typical Speech |
+| Class | Meaning |
 |---|---|
-| Recordings from speakers with dysarthria | Recordings from typical control speakers |
+| 🩷 Dysarthric Speech | Speech recordings from speakers with dysarthria |
+| 💙 Typical Speech | Speech recordings from typical control speakers |
 
-</div>
-
-The model produces class scores for the two categories.
-
-### 📊 Evaluation Metrics
-
-We assess the model using:
+The model's predictions can be evaluated using:
 
 - Accuracy
 - Precision
 - Recall
 - F1-score
 - Confusion Matrix
-- Classification Report
 
-Speaker-independent evaluation is important: recordings from the same speaker should not be shared across training and test sets.
-
-**Actual experimental results will be added after the model has been evaluated.**
+*Experimental results will be reported only after evaluation.*
 
 # 🔍 07. Explainable AI — Integrated Gradients
 
-A prediction tells us the model's output. Explainable AI helps us investigate which input features influenced that output.
+A classification result tells us what the model predicted. Explainable AI helps investigate which input features contributed to that prediction.
 
 This project uses **Integrated Gradients (IG)**.
 
-### 🌟 How does it work?
+Integrated Gradients compares an input with a baseline and accumulates gradients along the path between them.
 
-Integrated Gradients compares an actual input with a baseline and accumulates gradients along the path between them.
+### What does the visualization show?
 
-It produces attribution scores for input features.
-
-### What can we visualize?
-
-- 🔴 Regions with positive attribution for the selected class.
-- 🔵 Regions with negative attribution for the selected class.
-- 🌈 Time-frequency regions with different attribution strengths.
+- 🔴 Positive attribution regions for a selected class.
+- 🔵 Negative attribution regions for a selected class.
+- 🌈 Different attribution strengths across time-frequency regions.
 
 <div align="center">
 
-### The Explanation Stage
+### Understanding the model's attention to input features
 
-<img src="assets/integrated_gradients.png" width="85%" alt="Integrated Gradients heatmap placeholder"/>
+<img src="assets/integrated_gradients.png" width="85%" alt="Integrated Gradients visualization" />
 
-<sub>Replace this placeholder with an actual heatmap generated by your trained model.</sub>
+*Replace this image with an actual explanation generated by the model.*
 
 </div>
 
-*Attribution values describe the model's sensitivity to input features; they are not proof of medical causation.*
+Attribution is a model-interpretation technique. It does not establish medical causation.
 
-# 💻 08. Technology Wonderland
+# 🌐 08. Web Application
 
-<div align="center">
+The project includes an **HTML-based web application** designed to provide a user-friendly interface for interacting with the speech classification system.
 
-| Technology | What it does |
+### Frontend Technologies
+
+| Technology | Purpose |
 |---|---|
-| 🐍 Python | Main programming language |
-| 🔥 PyTorch | Deep learning framework |
-| 🤗 Hugging Face | Pretrained AST implementation |
-| 🎵 Librosa | Audio processing |
-| 🧩 Captum | Integrated Gradients |
-| 🔢 NumPy | Numerical computation |
-| 📊 Scikit-learn | Model evaluation |
-| 🎨 Matplotlib | Visualization |
-| 🖥️ Streamlit | Application interface, if used |
+| HTML | Webpage structure |
+| CSS | Styling and visual design |
+| JavaScript | Frontend interactions |
 
-</div>
-
-# 🖼️ 09. Application Gallery
+The application connects to the AI model through the backend or inference mechanism implemented in this repository.
 
 <div align="center">
 
-### 🎀 A Little Preview of the Project
+### 🎀 Application Preview
+
+<img src="assets/demo.gif" width="90%" alt="Web application demonstration" />
+
+*Replace with a real recording of the working application.*
 
 </div>
 
-Add your own application screenshots below.
+# 💻 09. Technology Stack
 
-| 🎧 Audio Input | 🌈 Spectrogram |
+| Technology | Role |
 |---|---|
-| `assets/audio_input.png` | `assets/spectrogram.png` |
-
-| 🎯 Classification | 🔍 XAI Explanation |
-|---|---|
-| `assets/prediction.png` | `assets/integrated_gradients.png` |
-
-### 🎬 Application Demo
-
-Once you record your application, upload the GIF to `assets/demo.gif`.
-
-<div align="center">
-
-<img src="assets/demo.gif" width="90%" alt="Application demonstration placeholder"/>
-
-<sub>Replace this with a real screen recording of your application.</sub>
-
-</div>
+| Python | Main programming language |
+| PyTorch | Deep learning |
+| Hugging Face Transformers | AST model implementation, if used |
+| Librosa | Audio processing, if used |
+| Captum | Integrated Gradients, if used |
+| NumPy | Numerical operations |
+| Scikit-learn | Evaluation metrics |
+| Matplotlib | Visualization |
+| HTML | Frontend structure |
+| CSS | Frontend styling |
+| JavaScript | Frontend functionality |
 
 # 📁 10. Project Structure
 
 ```text
 Explainable-Dysarthric-Speech-Classification/
 │
+├── index.html
+├── style.css
+├── script.js
+│
 ├── app.py
 ├── requirements.txt
-├── README.md
 │
 ├── notebooks/
 │   └── TORGO_AST_Classification.ipynb
 │
 ├── models/
-│   └── model_checkpoint/
 │
 ├── assets/
+│   ├── anime-intro.gif
 │   ├── demo.gif
 │   ├── audio_input.png
 │   ├── spectrogram.png
 │   ├── prediction.png
 │   └── integrated_gradients.png
 │
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
-*This is a suggested layout. Keep only files and folders that actually exist in your repository.*
+*This is an illustrative structure. Adjust it to match the actual files in the repository.*
 
 # 🚀 11. Getting Started
 
-### Step 1 — Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/Explainable-Dysarthric-Speech-Classification.git
 ```
 
-### Step 2 — Open the Project
+### 2. Open the project folder
 
 ```bash
 cd Explainable-Dysarthric-Speech-Classification
 ```
 
-### Step 3 — Install Dependencies
+### 3. Install Python dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4 — Launch the Application
+### 4. Launch the application
 
-For a Streamlit application:
+For a standalone HTML frontend, open `index.html` in your browser.
 
-```bash
-streamlit run app.py
-```
+If the frontend requires a Python backend or model server, start that service using the actual command and configuration provided by the project.
 
-Use the correct launch command for your actual application.
+# 🎧 12. Dataset
 
-### 🎧 Dataset Setup
+This project uses the **TORGO Speech Database**, which contains speech recordings from speakers with dysarthria and typical control speakers.
 
-This project uses the TORGO Speech Database.
+The original dataset is not included in this repository. Obtain it through its authorized distribution source and configure the local dataset path before running the experiments.
 
-The original recordings are not included in this repository. Obtain the dataset through its authorized distribution source and configure the dataset path according to the project instructions.
+# ⚠️ 13. Limitations & Responsible AI
 
-# 🌱 12. Limitations & Responsible AI
-
-Every AI project has limitations, and understanding them is part of good research.
-
-- TORGO contains a limited number of speakers.
+- The dataset has a limited number of speakers.
 - Recording conditions may influence model predictions.
-- Speaker-independent testing is essential for evaluating generalization.
-- Integrated Gradients provides attribution, not a medical explanation.
-- Performance on this dataset does not guarantee performance in real-world clinical settings.
+- Speaker-independent evaluation is important for testing generalization.
+- Integrated Gradients provides model attributions, not clinical explanations.
+- Performance on TORGO does not guarantee performance on other populations or real-world clinical recordings.
 
-**This project is an experimental academic speech classification system, not a clinical diagnostic tool.**
+**This is an academic research project, not a medical diagnostic system.**
 
-# 🔮 13. Future Dreams
+# 🔮 14. Future Work
 
-Some possible directions for future research:
+- 🌍 Evaluate on additional speech datasets.
+- 🧠 Investigate alternative Transformer architectures.
+- 🎯 Improve speaker-independent generalization.
+- 🔍 Compare multiple Explainable AI methods.
+- 🎨 Improve spectrogram and attribution visualizations.
+- 🤝 Explore assistive speech technology applications.
 
-- 🌍 Testing on additional speech datasets.
-- 🧠 Exploring alternative Transformer architectures.
-- 🎯 Improving speaker-independent generalization.
-- 🔍 Comparing multiple Explainable AI techniques.
-- 🎨 Developing more informative visualization methods.
-- 🤝 Investigating applications in assistive speech technology.
-
-# 👩‍💻 14. About the Developer
+# 👩‍💻 15. Developer
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FCE7F3,50:EDE9FE,100:CFFAFE&height=100&text=Sara%20Jahangir&fontSize=32&fontColor=6B21A8" width="90%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FCE7F3,50:EDE9FE,100:CFFAFE&height=100&text=Sara%20Jahangir&fontSize=32&fontColor=6B21A8" width="90%" />
 
 ### 🌸 Sara Jahangir
 
 **BS Artificial Intelligence**
 
-AI · Machine Learning · Deep Learning · Robotics · Explainable AI
+Artificial Intelligence · Deep Learning · Robotics · Explainable AI
 
 *Building intelligent systems, one experiment at a time.*
 
@@ -377,8 +319,8 @@ AI · Machine Learning · Deep Learning · Robotics · Explainable AI
 
 ### 💜 Thank You for Visiting!
 
-**Making AI more understandable, one spectrogram at a time.**
+*Making AI more understandable, one spectrogram at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,35:7C3AED,70:DB2777,100:06B6D4&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,40:7C3AED,75:DB2777,100:06B6D4&height=120&section=footer" width="100%" />
 
 </div>
