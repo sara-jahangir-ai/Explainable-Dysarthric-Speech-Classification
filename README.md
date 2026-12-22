@@ -1,3 +1,19 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Explainable%20Speech%20AI&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Audio+Spectrogram+Transformer;Dysarthric+Speech+Classification;Explainable+AI+with+Integrated+Gradients" alt="Typing SVG"/>
+</a>
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![XAI](https://img.shields.io/badge/Explainable_AI-8A2BE2?style=for-the-badge)
+
+</div>
 # Explainable Transformer-Based Dysarthric Speech Classification
 
 <p align="center">
@@ -9,6 +25,62 @@
 </p>
 
 ---
+<div align="center">
+
+## PROJECT PIPELINE
+
+</div>
+
+```text
+       AUDIO RECORDINGS
+              |
+              v
+      AUDIO PREPROCESSING
+              |
+              v
+      LOG-MEL SPECTROGRAM
+              |
+              v
+       PATCH EMBEDDINGS
+              |
+              v
+      AST TRANSFORMER
+              |
+              v
+     SPEECH CLASSIFICATION
+              |
+              v
+      INTEGRATED GRADIENTS
+              |
+              v
+       XAI HEATMAP
+       
+## 3. Add an animated project demonstration
+
+Once your application is working, record a short screen demonstration and save it as:
+
+`assets/demo.gif`
+
+Then insert this into your README:
+
+```html
+<div align="center">
+
+## APPLICATION DEMONSTRATION
+
+<img src="assets/demo.gif" width="85%" alt="Application demonstration"/>
+
+</div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+
+**Exploring Speech Intelligence Through Transformers and Explainable AI**
+
+Developed by Sara Jahangir
+
+</div>
+
 
 ## Project Overview
 
